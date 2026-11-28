@@ -12,7 +12,7 @@ class JSRClient
 {
     private static $jasperUser = 'jasperadmin';
     private static $jasperPass = 'jasperadmin';
-    private static $URLServer = 'http://192.168.25.5:8080/jasperserver';
+    private static $URLServer = 'http://192.168.26.5:8080/jasperserver';
 
     public function __construct()
     {

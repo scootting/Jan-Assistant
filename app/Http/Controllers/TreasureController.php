@@ -253,7 +253,7 @@ class TreasureController extends Controller
                 $headers = [
                     'x-cpt-authorization' => 'eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJBR0VUSUMiLCJpYXQiOjE3MDU0NzkzMjMsImlkVXN1YXJpb0FwbGljYWNpb24iOjM5LCJpZFRyYW1pdGUiOiIxMDYxIn0.iFGuBmsIffgnJSLynYax3X87If-tFzgoJKmSltFhNWM',
                     'Content-Type'        => 'application/json',
-                    'Authorization'       => 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MDEwOTI0MCIsImV4cCI6MTc5NDk3NDM5OSwiaXNzIjoiS3ZzMzh4cU44Vk9ETm1DOEZQczM0NTdDMU02U05Xc1kifQ.oVrtCB-p4zHvtbxXI_b7o1hpNXD13JYiOqJ19URl39E',
+                    'Authorization'       => 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MDEwOTI0MCIsImV4cCI6MTgyNjU5Njc5OSwiaXNzIjoiVjdaOVdMa2U1T0ZBUTJ0aktyZkV5ZjQ4YlZ5QmI3NG8ifQ.e0npCjp9FgB8cxSHEbJFRqlm9Un8WyvjYGQFIR1EHgA',
                 ];
                 break;
             case 'CPT':
@@ -288,7 +288,7 @@ class TreasureController extends Controller
             $headers   = [
                 'x-cpt-authorization' => 'eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJBR0VUSUMiLCJpYXQiOjE3MDU0NzkzMjMsImlkVXN1YXJpb0FwbGljYWNpb24iOjM5LCJpZFRyYW1pdGUiOiIxMDYxIn0.iFGuBmsIffgnJSLynYax3X87If-tFzgoJKmSltFhNWM',
                 'Content-Type'        => 'application/json',
-                'Authorization'       => 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MDEwOTI0MCIsImV4cCI6MTc5NDk3NDM5OSwiaXNzIjoiS3ZzMzh4cU44Vk9ETm1DOEZQczM0NTdDMU02U05Xc1kifQ.oVrtCB-p4zHvtbxXI_b7o1hpNXD13JYiOqJ19URl39E',
+                'Authorization'       => 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MDEwOTI0MCIsImV4cCI6MTgyNjU5Njc5OSwiaXNzIjoiVjdaOVdMa2U1T0ZBUTJ0aktyZkV5ZjQ4YlZ5QmI3NG8ifQ.e0npCjp9FgB8cxSHEbJFRqlm9Un8WyvjYGQFIR1EHgA',
             ];
 
         } else {
